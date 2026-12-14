@@ -1,0 +1,22 @@
+{
+	"name": "demo-adf-ss",
+	"properties": {
+		"globalParameters": {
+			"email_recepient": {
+				"type": "string",
+				"value": "sanchitagadge122@gmail.com"
+			}
+		},
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "d96cd305-6865-42e4-9830-e03a95532a81",
+		"tenantId": "c7ac13c0-90c3-4aa6-b519-72c0c8cc9517"
+	}
+}
